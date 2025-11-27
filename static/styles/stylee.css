@@ -1,0 +1,141 @@
+/* Reset & Base */
+body {
+  animation: fade-in 0.8s ease-out;
+  background: #f9f9f9;
+  color: #202124;
+  font-family: -apple-system, blinkmacsystemfont, 'segoe ui', roboto, oxygen, ubuntu, cantarell, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 0 16px;
+}
+
+/* Header */
+.site-header {
+  align-items: center;
+  display: flex;
+  height: 64px;
+  justify-content: space-between;
+  padding-top: 16px;
+  width: 100%;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.btn-login {
+  background: transparent;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  color: #1a73e8;
+  font-weight: 500;
+  padding: 8px 24px;
+  transition: background 0.2s;
+}
+
+.btn-login:hover {
+  background: #f1f3f4;
+}
+
+/* Hero Section */
+.hero {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 32px;
+}
+
+.hero-content {
+  margin-bottom: 40px;
+  max-width: 480px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  color: #5f6368;
+  font-size: 1.125rem;
+  margin-bottom: 32px;
+}
+
+.btn-cta {
+  background: #1a73e8;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 500;
+  padding: 12px 32px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.btn-cta:hover {
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.3);
+  transform: translateY(-2px);
+}
+
+.hero-image {
+  height: auto;
+  max-width: 100%;
+  width: 300px;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Desktop Adaptive */
+@media (min-width: 1366px) {
+  .container {
+    margin: 0 auto;
+    max-width: 1280px;
+  }
+
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .hero-content {
+    margin-bottom: 0;
+    padding-right: 64px;
+    text-align: left;
+  }
+
+  .hero-image {
+    width: 500px;
+  }
+}
